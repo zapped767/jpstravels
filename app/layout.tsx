@@ -33,12 +33,12 @@ export const metadata: Metadata = {
   applicationName: 'JPS Sri Lankan Tours',
   openGraph: {
     type: 'website', locale: 'en_GB', siteName: 'JPS Sri Lankan Tours',
-    title: 'JPS Sri Lankan Tours| Private Sri Lanka Tours',
+    title: 'JPS Sri Lankan Tours | Private Sri Lanka Tours',
     description: 'Private journeys across Sri Lanka, from the Ramayana trail to the island’s hill country and coast.',
     images: [{ url: '/images/sigiriya-aerial.webp', alt: 'Sigiriya Rock Fortress in Sri Lanka' }],
   },
   twitter: { card: 'summary_large_image' },
-  icons: { icon: '/images/jps-icon.png' },
+
 };
 
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#0D469F' };
@@ -46,7 +46,7 @@ export const viewport: Viewport = { width: 'device-width', initialScale: 1, them
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const jsonLd = {
     '@context': 'https://schema.org', '@type': 'TravelAgency',
-    name: 'JPS Sri Lankan Tours', url: siteUrl, logo: `${siteUrl}/images/jps-logo.png`,
+    name: 'JPS Sri Lankan Tours', url: siteUrl, logo: `${siteUrl}/images/JPS%20Sri%20Lankan%20Tours%20Logo.png`,
     telephone: CONTACT.phone, email: CONTACT.email,
     address: {
       '@type': 'PostalAddress', streetAddress: '188, 2nd Floor, Kandy Road',

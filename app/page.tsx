@@ -10,7 +10,11 @@ import { tours, trailTours } from '@/lib/data';
 import { destinations, getDestination } from '@/lib/places';
 
 export const metadata: Metadata = {
-  title: 'Private Sri Lanka Tours & Ramayana Pilgrimages',
+  title: {
+    absolute: 'JPS Sri Lankan Tours | Private Tours & Ramayana Pilgrimages',
+  },
+  description:
+    'Plan a private Sri Lanka trip with JPS Sri Lankan Tours. Explore Sigiriya, Ella, wildlife safaris and the Ramayana Trail with a personalised itinerary.',
   alternates: { canonical: '/' },
 };
 
