@@ -1,10 +1,10 @@
-# JPS Travels
+# JPS Sri Lankan Tours
 
-JPS Travels is a Next.js App Router site with TypeScript, Tailwind CSS, local fonts and destination photography served from `public/images`.
+JPS Sri Lankan Tours is a Next.js App Router site with TypeScript, Tailwind CSS, local fonts and destination photography served from `public/images`.
 
 ## Run locally
 
-Install Node.js 22 LTS or later. Extract the ZIP, then open the extracted `JPS-Travels-Premium` folder in PowerShell or your terminal.
+Install Node.js 22 LTS or later. Extract the ZIP, then open the extracted `JPS Sri Lankan Tours-Premium` folder in PowerShell or your terminal.
 
 ```bash
 npm ci

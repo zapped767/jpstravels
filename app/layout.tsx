@@ -28,12 +28,12 @@ const instrument = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: 'JPS Travels | Private Sri Lanka Tours', template: '%s | JPS Travels' },
-  description: 'Plan a private Sri Lanka tour with JPS Travels. Explore the Ramayana trail, Sigiriya, Ella, wildlife safaris and the coast.',
-  applicationName: 'JPS Travels',
+  title: { default: 'JPS Sri Lankan Tours | Private Sri Lanka Tours', template: '%s | JPS Sri Lankan Tours' },
+  description: 'Plan a private Sri Lanka tour with JPS Sri Lankan Tours. Explore the Ramayana trail, Sigiriya, Ella, wildlife safaris and the coast.',
+  applicationName: 'JPS Sri Lankan Tours',
   openGraph: {
-    type: 'website', locale: 'en_GB', siteName: 'JPS Travels',
-    title: 'JPS Travels | Private Sri Lanka Tours',
+    type: 'website', locale: 'en_GB', siteName: 'JPS Sri Lankan Tours',
+    title: 'JPS Sri Lankan Tours| Private Sri Lanka Tours',
     description: 'Private journeys across Sri Lanka, from the Ramayana trail to the island’s hill country and coast.',
     images: [{ url: '/images/sigiriya-aerial.webp', alt: 'Sigiriya Rock Fortress in Sri Lanka' }],
   },
@@ -46,7 +46,7 @@ export const viewport: Viewport = { width: 'device-width', initialScale: 1, them
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const jsonLd = {
     '@context': 'https://schema.org', '@type': 'TravelAgency',
-    name: 'JPS Travels', url: siteUrl, logo: `${siteUrl}/images/jps-logo.png`,
+    name: 'JPS Sri Lankan Tours', url: siteUrl, logo: `${siteUrl}/images/jps-logo.png`,
     telephone: CONTACT.phone, email: CONTACT.email,
     address: {
       '@type': 'PostalAddress', streetAddress: '188, 2nd Floor, Kandy Road',

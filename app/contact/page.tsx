@@ -6,21 +6,21 @@ import PageCover from '@/components/PageCover';
 
 export const metadata: Metadata = {
   title: 'Contact & Plan a Private Sri Lanka Tour',
-  description: 'Contact JPS Travels in Kurunegala to plan a private Sri Lanka tour or Ramayana pilgrimage.',
+  description: 'Contact JPS Sri Lankan Toursin Kurunegala to plan a private Sri Lanka tour or Ramayana pilgrimage.',
   alternates: { canonical: '/contact' },
 };
 
 const methods = [
   { icon: Phone, label: 'Call', details: CONTACT.phone, href: `tel:${CONTACT.phone.replace(/\s/g, '')}` },
   { icon: Mail, label: 'Email', details: CONTACT.email, href: `mailto:${CONTACT.email}` },
-  { icon: MessageCircle, label: 'WhatsApp', details: 'Chat with JPS Travels', href: whatsapp('Hello JPS Travels!') },
+  { icon: MessageCircle, label: 'WhatsApp', details: 'Chat with JPS Sri Lankan Tours', href: whatsapp('Hello JPS Sri Lankan Tours!') },
   { icon: MapPin, label: 'Office directions', details: CONTACT.address, href: CONTACT.map },
 ];
 
 export default function ContactPage() {
   return (
     <>
-      <PageCover label="Contact JPS Travels" title={<>Plan your <em className="text-yellow">Sri Lanka trip.</em></>} description="Tell us your dates, group size and the places you’d like to visit. We’ll help put the route together." />
+      <PageCover label="Contact JPS Sri Lankan Tours" title={<>Plan your <em className="text-yellow">Sri Lanka trip.</em></>} description="Tell us your dates, group size and the places you’d like to visit. We’ll help put the route together." />
       <section className="section-space bg-cream">
         <div className="container-main grid items-start gap-8 lg:grid-cols-[.85fr_1.15fr] lg:gap-12">
           <div>

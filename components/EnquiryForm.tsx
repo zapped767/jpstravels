@@ -9,7 +9,7 @@ export default function EnquiryForm() {
     event.preventDefault();
     const fields = new FormData(event.currentTarget);
     const message = [
-      'Hello JPS Travels! I’d like to plan a Sri Lanka trip.',
+      'Hello JPS SRI LANKAN TOURS! I’d like to plan a Sri Lanka trip.',
       `Name: ${fields.get('name')}`,
       `Email: ${fields.get('email')}`,
       `Travel dates: ${fields.get('dates') || 'Flexible'}`,
